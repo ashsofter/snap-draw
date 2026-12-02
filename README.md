@@ -29,7 +29,7 @@ Draw an arrow on the bug first, and the agent knows where to look.
 2. Open it. macOS asks for Screen Recording permission the first time you take a snap.
 3. To keep using it after 7 days, buy a license and enter the key in Preferences › License. One key works on up to 3 Macs.
 
-SnapDraw checks for updates once a day and installs them for you.
+SnapDraw checks for updates once a day and asks before it installs one.
 
 ## Links
 
